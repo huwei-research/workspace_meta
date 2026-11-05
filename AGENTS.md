@@ -9,6 +9,7 @@
 ## 文件职责与维护入口
 
 - 项目AGENTS.md说明项目身份、真实入口、特殊数学条件与可用检查，并指向该项目明确指定的唯一当前状态入口。
+- 每个逻辑项目另指定一份统一Markdown科研过程日志，默认research_log.md，沿用已有等价入口；各类科研实质推进后记录时间、问题、操作、核心结论、依据及下一步。大规模数据配套可上传、低内存读取的精简版本与内容说明。具体字段、保存和同步要求见[项目管理说明](research_harness/policies/project_management.md)。
 - projects.json登记逻辑项目、关联仓库与各仓库角色；PROJECTS.md由它生成，作为阅读导航。
 - workspace-repos.json登记仓库远端与分支信息；研究进展和结论由项目内文件维护。
 - research_harness/policies维护通用要求和详细规范；research_harness/skills维护专业方法。命名、路径、运行与存储细则见[项目管理说明](research_harness/policies/project_management.md)，维护工具用法见[使用指南](research_harness/README.md)。

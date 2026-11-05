@@ -13,6 +13,8 @@ Research、Publish、Public、Experimental、LiteratureLibrary分别保存研究
 
 ## 已有同步与迁移工具
 
+科研过程按[统一日志规范](research_harness/policies/project_management.md#统一科研过程日志)记录到项目指定的一份Markdown文件，当前状态入口链接该日志。大规模数据按[精简同步规范](research_harness/policies/project_management.md#大规模数据的精简同步版本)保留可上传、低内存读取的小规模版本，连同内容说明和生成脚本保存；原始数据留在既定存储位置。
+
 setup.ps1用于明确的新机器恢复；sync_all.ps1默认Status，Fetch/Pull/Push是不同操作。先阅读实际参数和目标，日常研究不自动调用同步。
 audit_workspace.ps1是可选管理检查；其DeepNaming不是所有项目的日常前置要求。inventory_transfer/export_workspace/verify_transfer用于明确的可信介质转移任务，不等于云备份。
 旧restore_codex_skills.ps1仅保留显式Legacy恢复；新科研能力从research_harness维护源部署，不整库恢复旧技能。

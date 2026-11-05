@@ -22,6 +22,18 @@ Do not replace the manifest with category wildcards or a hand-written clone
 loop. Those approaches clone the wrong branch for split-history projects and
 miss newly added repositories.
 
+## Research records and compact data
+
+Before synchronizing research updates, locate the project's single Markdown
+research log through its AGENTS.md and check that substantive progress has dated
+entries with actions, conclusions, evidence links, and next steps. Follow the
+[research logging and data rules](research_harness/policies/project_management.md).
+Large datasets must have a compact, low-memory version with content descriptions,
+generation scripts, source-version mapping, and verified reading or analysis
+examples. Synchronize the small data and its supporting files; retain large raw
+outputs at their designated storage locations. Record missing compact versions
+as pending work. Check the actual staged file list and repository visibility.
+
 ## Prerequisites
 
 - Git 2.40 or newer
