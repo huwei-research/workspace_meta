@@ -47,3 +47,8 @@ __pycache__/
 
 # Independently maintained local Harness source.
 /research_harness/
+
+# Local worktrees and temporary execution directories
+/.local/
+/.worktrees/
+/.a10k*/

@@ -1,19 +1,32 @@
 # 科研工作区说明
 
-本工作区按研究问题组织项目。先通过[项目导航](PROJECTS.md)或实际目录定位目标，再读该项目AGENTS及当前任务需要的README/状态片段；子目录有真正局部契约时继续读取。
-用户当前任务优先。科研探索优先于提前设限：充分构造、推导、实现和检验，必要时才依据证据与资源调整范围。使用标准数学术语和清楚自然的语言，正式结论准确说明依据。
+本文件说明工作区的项目导航、文件职责与仓库组织。通用行为要求沿用用户级AGENTS.md，其维护源为[通用工作要求](research_harness/policies/core_rules.md)。
 
-## 规则与事实各归其位
+## 项目定位
 
-- 通用规则、命名和存储规范的维护源在research_harness/policies；专业方法在其skills。按需要查相关部分，不默认通读全部。
-- 项目AGENTS维护项目身份、真实入口、特殊数学条件与可用检查；唯一当前状态保存进展和下一步，历史文档保存当时事实。
-- projects.json关联逻辑项目和仓库角色，PROJECTS.md是生成导航；workspace-repos.json继续维护远端与分支登记，不重复维护研究结论。
-- 旧L0/L1、总路由、旧强制技能和旧一键科研流程全部退出现行默认使用；已有独立工具产品与历史资料保留，按明确任务选用。
+本工作区按研究问题组织项目。通过[项目导航](PROJECTS.md)或实际目录定位目标，阅读目标项目的AGENTS.md及当前任务相关的README和状态片段；进入有专门规则的子目录时，继续读取适用于该目录的AGENTS.md。
 
-## 仓库与类别
+## 文件职责与维护入口
 
-workspace-meta与每个子仓库独立，.git文件也表示边界。按各仓库保存，不从父仓递归暂存子项目；新research_harness是独立本地仓库。
-Research拥有研究工作，Publish拥有论文生产与交付，Public拥有发布代码；Public名称不证明远端公开，也不授权公开私有内容。Experimental允许轻量非Git原型。LiteratureLibrary提供可选资料服务。Personal和Archive遵循各自保存边界。
-不默认提交、推送、发布或更改远端。保留用户未提交工作、原始结果和冻结资产。源码、目录或名称变更同步处理引用并验证受影响行为；既有数学符号、公开接口与历史来源不做机械统一。
+- 项目AGENTS.md说明项目身份、真实入口、特殊数学条件与可用检查，并指向该项目明确指定的唯一当前状态入口。
+- projects.json登记逻辑项目、关联仓库与各仓库角色；PROJECTS.md由它生成，作为阅读导航。
+- workspace-repos.json登记仓库远端与分支信息；研究进展和结论由项目内文件维护。
+- research_harness/policies维护通用要求和详细规范；research_harness/skills维护专业方法。命名、路径、运行与存储细则见[项目管理说明](research_harness/policies/project_management.md)，维护工具用法见[使用指南](research_harness/README.md)。
 
-日常任务直接围绕科学问题执行，不先运行全库审计或Harness自检。需要详细规范时查看[项目管理说明](research_harness/policies/project_management.md)；维护工具用法见[使用指南](research_harness/README.md)。
+## 仓库组织
+
+工作区根仓库workspace-meta、各项目仓库和research_harness分别拥有独立的Git边界。识别边界时同时检查.git目录和.git文件；暂存操作限定于目标仓库，避免从父仓递归暂存子项目。
+
+## 目录类别
+
+| 类别 | 职责 |
+|---|---|
+| Research | 研究源码、证明、实验与探索 |
+| Publish | 论文生产与交付 |
+| Public | 可分发软件代码；远端可见性以实际配置为准 |
+| Experimental | 轻量探索与原型，按项目需要使用Git |
+| LiteratureLibrary | 文献资料及相关工具服务 |
+| Personal | 个人资料，具体保存与访问要求见该目录的AGENTS.md |
+| Archive | 历史归档，具体内容和保存要求查阅对应归档说明 |
+
+一个逻辑项目可以关联多个类别下的仓库，具体分工以projects.json及项目入口说明为准。

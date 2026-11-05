@@ -10,6 +10,18 @@
   },
   "repositories": [
     {
+      "category": "Public",
+      "path": "Public/qstr",
+      "owner": "huwei0121",
+      "repo": "qstr",
+      "remote": "https://github.com/huwei0121/qstr.git",
+      "localBranch": "codex/release-v0.1.0",
+      "remoteBranch": "codex/release-v0.1.0",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Public Q-STR v0.1.0 release explicitly authorized on 2026-10-26. Publish curated exports explicitly; do not automatically synchronize research materials."
+    },
+    {
       "category": "Research",
       "path": "Research/quantum_pico_barn",
       "owner": "huwei-research",
@@ -335,6 +347,42 @@
       "visibility": "private",
       "syncEnabled": true,
       "note": "Private rules and reviewed source whitelist authorized on 2026-10-21; data, weights, results and private deliverables stay local."
+    },
+    {
+      "category": "Research",
+      "path": "Research/nm_information",
+      "owner": "huwei-research",
+      "repo": "nm_information",
+      "remote": "https://github.com/huwei-research/nm_information.git",
+      "localBranch": "codex/initial_sync",
+      "remoteBranch": "codex/initial_sync",
+      "visibility": "private",
+      "syncEnabled": true,
+      "note": "Private project synchronization authorized on 2026-11-05."
+    },
+    {
+      "category": "Experimental",
+      "path": "Experimental/simplex_curvature_probe",
+      "owner": "huwei-research",
+      "repo": "simplex_curvature_probe",
+      "remote": "https://github.com/huwei-research/simplex_curvature_probe.git",
+      "localBranch": "codex/initial_sync",
+      "remoteBranch": "codex/initial_sync",
+      "visibility": "private",
+      "syncEnabled": true,
+      "note": "Private project synchronization authorized on 2026-11-05."
+    },
+    {
+      "category": "Public",
+      "path": "Public/qgrn",
+      "owner": "huwei0121",
+      "repo": "qgrn",
+      "remote": "https://github.com/huwei0121/qgrn.git",
+      "localBranch": "codex/release-v0.1.0",
+      "remoteBranch": "codex/release-v0.1.0",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Curated public release; publish explicitly."
     }
   ],
   "excludedLocalDependencies": [

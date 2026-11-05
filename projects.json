@@ -9,6 +9,10 @@
         {
           "path": "Research/quantum_orbit_dfo",
           "role": "研究主仓"
+        },
+        {
+          "path": "Public/qstr",
+          "role": "公开求解器与实验复现"
         }
       ]
     },
@@ -20,6 +24,10 @@
         {
           "path": "Research/quantum_pico_barn",
           "role": "研究主仓"
+        },
+        {
+          "path": "Public/qgrn",
+          "role": "公开求解器与实验复现"
         }
       ]
     },
@@ -123,6 +131,17 @@
       "repo_refs": [
         {
           "path": "Research/nm_geometry",
+          "role": "研究主仓"
+        }
+      ]
+    },
+    {
+      "project_id": "nm_information",
+      "display_name": "NMInformation",
+      "entry_root": "Research/nm_information",
+      "repo_refs": [
+        {
+          "path": "Research/nm_information",
           "role": "研究主仓"
         }
       ]
@@ -271,6 +290,17 @@
         {
           "path": "research_harness",
           "role": "统一维护源"
+        }
+      ]
+    },
+    {
+      "project_id": "simplex_curvature_probe",
+      "display_name": "SimplexCurvatureProbe",
+      "entry_root": "Experimental/simplex_curvature_probe",
+      "repo_refs": [
+        {
+          "path": "Experimental/simplex_curvature_probe",
+          "role": "曲率与历史几何实验原型"
         }
       ]
     }
