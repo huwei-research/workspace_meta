@@ -23,7 +23,7 @@
 | 类别 | 职责 |
 |---|---|
 | Research | 研究源码、证明、实验与探索 |
-| Publish | 论文生产与交付 |
+| Publish | 确定版本论文与交付构建；可编辑主稿在研究主仓 |
 | Public | 可分发软件代码；远端可见性以实际配置为准 |
 | Experimental | 轻量探索与原型，按项目需要使用Git |
 | LiteratureLibrary | 文献资料及相关工具服务 |
@@ -31,3 +31,10 @@
 | Archive | 历史归档，具体内容和保存要求查阅对应归档说明 |
 
 一个逻辑项目可以关联多个类别下的仓库，具体分工以projects.json及项目入口说明为准。
+
+## 研究主源与交付方向
+
+研究项目的算法、实验、结果、理论、可编辑论文及技术文档统一在 Research 主仓维护；Experimental 原型沿用自身主仓。Publish/Public 在版本确定后接收交付副本。独立软件、服务与共享包装工具按 projects.json 中明确登记的例外维护。
+projects.json 的 ownership 指定实际主源和待整理状态，各仓 AGENTS 的 project-ownership 声明必须一致。旧布局尚未迁移时登记 pending_consolidation，保留实际文件位置；下一次实质修改前归并受影响源文件与依赖，禁止仅改登记就声称迁移完成。
+新建项目、改变仓库分工、迁移主源或准备交付时，从工作区执行 `python research_harness/tools/check_project_ownership.py --workspace . --project PROJECT_ID`。退出码 1 为声明错误，2 为仍有待归并来源；先处理涉及的项目再交付。日常局部研究无需反复运行全工作区检查。
+导出前核对副本的独有修改，保存版本/摘要、文件清单与验证结果；冻结资产和原始结果保持原有保存要求。此次核查与待办见 [项目主源核查](research_harness/docs/project_ownership_audit_20261110.md)。

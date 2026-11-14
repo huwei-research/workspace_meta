@@ -9,7 +9,7 @@
 - [仓库登记](workspace-repos.json)：已有仓库、远端、分支；不记录科研结论。
 - [技能部署说明](SKILLS_SYNC.md)：新规则和专业方法的维护、部署与旧入口停用。
 
-Research、Publish、Public、Experimental、LiteratureLibrary分别保存研究、论文生产、发布代码、原型和文献服务。Personal与Archive保留独立隐私和历史边界。
+Research、Publish、Public、Experimental、LiteratureLibrary分别保存研究主源、确定版本论文、交付代码、原型和文献服务。Personal与Archive保留独立隐私和历史边界。
 
 ## 已有同步与迁移工具
 
@@ -20,3 +20,5 @@ audit_workspace.ps1是可选管理检查；其DeepNaming不是所有项目的日
 旧restore_codex_skills.ps1仅保留显式Legacy恢复；新科研能力从research_harness维护源部署，不整库恢复旧技能。
 
 子项目各有独立Git根，不从workspace_meta递归暂存项目内容。详细同步/转移历史说明仍在SYNC_GUIDE.md和TRANSFER_GUIDE.md；其中旧科研入口不覆盖现行AGENTS和SKILLS_SYNC。
+
+仓库职责变更与交付前执行[主源检查](research_harness/docs/project_ownership.md)，核查结果见[2026-11-10 记录](research_harness/docs/project_ownership_audit_20261110.md)。

@@ -8,13 +8,19 @@
       "repo_refs": [
         {
           "path": "Research/quantum_orbit_dfo",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         },
         {
           "path": "Public/qstr",
-          "role": "公开求解器与实验复现"
+          "role": "公开求解器与实验复现",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/quantum_orbit_dfo"
+      }
     },
     {
       "project_id": "pico",
@@ -23,13 +29,19 @@
       "repo_refs": [
         {
           "path": "Research/quantum_pico_barn",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         },
         {
           "path": "Public/qgrn",
-          "role": "公开求解器与实验复现"
+          "role": "公开求解器与实验复现",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/quantum_pico_barn"
+      }
     },
     {
       "project_id": "buptr",
@@ -38,17 +50,28 @@
       "repo_refs": [
         {
           "path": "Research/buptr",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         },
         {
           "path": "Publish/buptr_paper",
-          "role": "论文生产"
+          "role": "现存工作源，待归入研究主仓",
+          "maintenance": "legacy_source"
         },
         {
           "path": "Public/buptr",
-          "role": "软件发布候选"
+          "role": "软件发布候选",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "pending_consolidation",
+        "source_root": "Research/buptr",
+        "reason": "研究代码与结果在 Research/buptr；v17.0 工作稿和 v17.5 写作计划仍在 Publish/buptr_paper。待比对依赖并归入研究主仓。",
+        "legacy_sources": [
+          "Publish/buptr_paper"
+        ]
+      }
     },
     {
       "project_id": "sqzo",
@@ -57,9 +80,14 @@
       "repo_refs": [
         {
           "path": "Research/sqzo",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/sqzo"
+      }
     },
     {
       "project_id": "barn",
@@ -68,9 +96,14 @@
       "repo_refs": [
         {
           "path": "Research/barn",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/barn"
+      }
     },
     {
       "project_id": "forn",
@@ -79,9 +112,14 @@
       "repo_refs": [
         {
           "path": "Research/forn",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/forn"
+      }
     },
     {
       "project_id": "frost",
@@ -90,9 +128,14 @@
       "repo_refs": [
         {
           "path": "Research/frost",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/frost"
+      }
     },
     {
       "project_id": "matro",
@@ -101,17 +144,24 @@
       "repo_refs": [
         {
           "path": "Research/matro",
-          "role": "研究主仓"
+          "role": "研究与开发主仓",
+          "maintenance": "source"
         },
         {
           "path": "Publish/matro_paper",
-          "role": "论文生产"
+          "role": "确定版本的论文交付",
+          "maintenance": "delivery"
         },
         {
           "path": "Public/matro",
-          "role": "软件发布候选"
+          "role": "确定版本的开源代码交付",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/matro"
+      }
     },
     {
       "project_id": "memotro",
@@ -120,9 +170,14 @@
       "repo_refs": [
         {
           "path": "Research/memotro",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/memotro"
+      }
     },
     {
       "project_id": "nm_geometry",
@@ -131,9 +186,24 @@
       "repo_refs": [
         {
           "path": "Research/nm_geometry",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
+        },
+        {
+          "path": "Publish/nm_geometry_paper",
+          "role": "确定版本论文交付",
+          "maintenance": "delivery"
+        },
+        {
+          "path": "Public/nm_geometry",
+          "role": "公开软件与精简复现",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/nm_geometry"
+      }
     },
     {
       "project_id": "nm_information",
@@ -142,9 +212,14 @@
       "repo_refs": [
         {
           "path": "Research/nm_information",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/nm_information"
+      }
     },
     {
       "project_id": "ritro",
@@ -153,9 +228,24 @@
       "repo_refs": [
         {
           "path": "Research/ritro",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
+        },
+        {
+          "path": "Publish/ritro_paper",
+          "role": "确定版本的COAP与arXiv论文交付",
+          "maintenance": "delivery"
+        },
+        {
+          "path": "Public/ritro",
+          "role": "确定版本的软件与精简复现数据交付",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/ritro"
+      }
     },
     {
       "project_id": "rssm",
@@ -164,9 +254,14 @@
       "repo_refs": [
         {
           "path": "Research/rssm",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/rssm"
+      }
     },
     {
       "project_id": "seertr",
@@ -175,9 +270,14 @@
       "repo_refs": [
         {
           "path": "Research/seertr",
-          "role": "研究主仓"
+          "role": "研究主仓",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/seertr"
+      }
     },
     {
       "project_id": "quasi_newton",
@@ -186,9 +286,14 @@
       "repo_refs": [
         {
           "path": "Experimental/quasi_newton",
-          "role": "实验项目导航"
+          "role": "实验项目导航",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/quasi_newton"
+      }
     },
     {
       "project_id": "self_correcting",
@@ -197,9 +302,14 @@
       "repo_refs": [
         {
           "path": "Experimental/self_correcting",
-          "role": "实验研究"
+          "role": "实验研究",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/self_correcting"
+      }
     },
     {
       "project_id": "metricized_muon_p0",
@@ -208,9 +318,14 @@
       "repo_refs": [
         {
           "path": "Experimental/metricized_muon_p0",
-          "role": "实验原型；规则与源码私有同步"
+          "role": "实验原型；规则与源码私有同步",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/metricized_muon_p0"
+      }
     },
     {
       "project_id": "jev_feasibility",
@@ -219,9 +334,14 @@
       "repo_refs": [
         {
           "path": "Experimental/jev_feasibility",
-          "role": "实验原型；规则与源码私有同步"
+          "role": "实验原型；规则与源码私有同步",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/jev_feasibility"
+      }
     },
     {
       "project_id": "railway_maintenance",
@@ -230,24 +350,40 @@
       "repo_refs": [
         {
           "path": "Experimental/railway_maintenance",
-          "role": "实验原型；规则与源码私有同步"
+          "role": "实验原型；规则与源码私有同步",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/railway_maintenance"
+      }
     },
     {
       "project_id": "disgrem",
       "display_name": "DisGRem",
-      "entry_root": "Publish/disgrem_paper",
+      "entry_root": "Research/disgrem",
       "repo_refs": [
         {
+          "path": "Research/disgrem",
+          "role": "研究与开发主仓",
+          "maintenance": "source"
+        },
+        {
           "path": "Publish/disgrem_paper",
-          "role": "论文生产"
+          "role": "确定版本论文交付",
+          "maintenance": "delivery"
         },
         {
           "path": "Public/disgrem",
-          "role": "软件发布"
+          "role": "软件交付与历史复现",
+          "maintenance": "delivery"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Research/disgrem"
+      }
     },
     {
       "project_id": "arxiv",
@@ -256,9 +392,15 @@
       "repo_refs": [
         {
           "path": "Publish/arxiv",
-          "role": "共享论文包装"
+          "role": "共享论文包装",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "independent",
+        "source_root": "Publish/arxiv",
+        "reason": "共享论文包装入口；各论文的研究主源由所属项目指定，本目录不统一接管论文研究。"
+      }
     },
     {
       "project_id": "math_research_harness",
@@ -267,9 +409,15 @@
       "repo_refs": [
         {
           "path": "Public/math_research_harness",
-          "role": "独立软件产品"
+          "role": "独立软件产品",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "independent",
+        "source_root": "Public/math_research_harness",
+        "reason": "独立软件产品，其已有 Public 仓为软件开发源；无对应 Research 研究仓。"
+      }
     },
     {
       "project_id": "research_lit_harness",
@@ -278,9 +426,15 @@
       "repo_refs": [
         {
           "path": "LiteratureLibrary/research_lit_harness",
-          "role": "可选文献资料服务"
+          "role": "可选文献资料服务",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "independent",
+        "source_root": "LiteratureLibrary/research_lit_harness",
+        "reason": "独立文献服务，LiteratureLibrary 下的服务仓为维护源。"
+      }
     },
     {
       "project_id": "research_harness",
@@ -289,9 +443,15 @@
       "repo_refs": [
         {
           "path": "research_harness",
-          "role": "统一维护源"
+          "role": "统一维护源",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "independent",
+        "source_root": "research_harness",
+        "reason": "工作区规则与工具的独立维护源。"
+      }
     },
     {
       "project_id": "simplex_curvature_probe",
@@ -300,9 +460,14 @@
       "repo_refs": [
         {
           "path": "Experimental/simplex_curvature_probe",
-          "role": "曲率与历史几何实验原型"
+          "role": "曲率与历史几何实验原型",
+          "maintenance": "source"
         }
-      ]
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/simplex_curvature_probe"
+      }
     }
   ],
   "boundaries": [

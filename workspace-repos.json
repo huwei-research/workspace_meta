@@ -83,8 +83,8 @@
       "owner": "huwei-research",
       "repo": "matro",
       "remote": "https://github.com/huwei-research/matro.git",
-      "localBranch": "master",
-      "remoteBranch": "research/master",
+      "localBranch": "codex/publication_20261114",
+      "remoteBranch": "codex/publication_20261114",
       "visibility": "private",
       "syncEnabled": true
     },
@@ -105,8 +105,8 @@
       "owner": "huwei-research",
       "repo": "nm_geometry",
       "remote": "https://github.com/huwei-research/nm_geometry.git",
-      "localBranch": "codex/nmgeometry-mechanism-v7",
-      "remoteBranch": "codex/nmgeometry-mechanism-v7",
+      "localBranch": "codex/publication_20261114",
+      "remoteBranch": "codex/publication_20261114",
       "visibility": "private",
       "syncEnabled": true
     },
@@ -128,8 +128,8 @@
       "owner": "huwei-research",
       "repo": "ritro",
       "remote": "https://github.com/huwei-research/ritro.git",
-      "localBranch": "codex/ritro-v7-2-final",
-      "remoteBranch": "codex/ritro-v7-2-final",
+      "localBranch": "codex/publication_20261114",
+      "remoteBranch": "codex/publication_20261114",
       "visibility": "private",
       "syncEnabled": true
     },
@@ -248,13 +248,13 @@
       "category": "Public",
       "path": "Public/matro",
       "owner": "huwei-research",
-      "repo": "matro",
-      "remote": "https://github.com/huwei-research/matro.git",
-      "localBranch": "master",
-      "remoteBranch": "master",
-      "visibility": "private",
-      "syncEnabled": true,
-      "note": "Public-release worktree; GitHub visibility remains private until publication is authorized."
+      "repo": "matro_software",
+      "remote": "https://github.com/huwei-research/matro_software.git",
+      "localBranch": "main",
+      "remoteBranch": "main",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only."
     },
     {
       "category": "Experimental",
@@ -383,6 +383,66 @@
       "visibility": "public",
       "syncEnabled": false,
       "note": "Curated public release; publish explicitly."
+    },
+    {
+      "category": "Publish",
+      "path": "Publish/ritro_paper",
+      "repo": "ritro_paper",
+      "remote": "https://github.com/huwei-research/ritro_paper.git",
+      "localBranch": "main",
+      "visibility": "private",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only.",
+      "owner": "huwei-research",
+      "remoteBranch": "main"
+    },
+    {
+      "category": "Public",
+      "path": "Public/ritro",
+      "repo": "ritro_software",
+      "remote": "https://github.com/huwei-research/ritro_software.git",
+      "localBranch": "main",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only.",
+      "owner": "huwei-research",
+      "remoteBranch": "main"
+    },
+    {
+      "category": "Research",
+      "path": "Research/disgrem",
+      "owner": "huwei-research",
+      "repo": "disgrem_research",
+      "remote": "https://github.com/huwei-research/disgrem_research.git",
+      "localBranch": "codex/publication_20261114",
+      "remoteBranch": "codex/publication_20261114",
+      "visibility": "private",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only."
+    },
+    {
+      "category": "Publish",
+      "path": "Publish/nm_geometry_paper",
+      "owner": "huwei-research",
+      "repo": "nm_geometry_paper",
+      "remote": "https://github.com/huwei-research/nm_geometry_paper.git",
+      "localBranch": "master",
+      "remoteBranch": "master",
+      "visibility": "private",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only."
+    },
+    {
+      "path": "Public/nm_geometry",
+      "category": "Public",
+      "owner": "huwei-research",
+      "repo": "nm_geometry_software",
+      "remote": "https://github.com/huwei-research/nm_geometry_software.git",
+      "localBranch": "main",
+      "remoteBranch": "main",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Explicit publication and synchronization authorized 2026-11-14; export selected source and compact data only."
     }
   ],
   "excludedLocalDependencies": [
