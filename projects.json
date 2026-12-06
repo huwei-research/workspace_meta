@@ -468,6 +468,54 @@
         "status": "aligned",
         "source_root": "Experimental/simplex_curvature_probe"
       }
+    },
+    {
+      "project_id": "crn_policy_search",
+      "display_name": "CRNPolicySearch",
+      "entry_root": "Experimental/crn_policy_search",
+      "repo_refs": [
+        {
+          "path": "Experimental/crn_policy_search",
+          "role": "策略搜索可行性实验",
+          "maintenance": "source"
+        }
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/crn_policy_search"
+      }
+    },
+    {
+      "project_id": "safe_rl_filter_probe",
+      "display_name": "Safe RL 复合步可行性实验",
+      "entry_root": "Experimental/safe_rl_filter_probe",
+      "repo_refs": [
+        {
+          "path": "Experimental/safe_rl_filter_probe",
+          "role": "多约束策略恢复实验原型",
+          "maintenance": "source"
+        }
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/safe_rl_filter_probe"
+      }
+    },
+    {
+      "project_id": "storm_trpo_feasibility",
+      "display_name": "STORM-TRPO 可行性实验",
+      "entry_root": "Experimental/storm_trpo_feasibility",
+      "repo_refs": [
+        {
+          "path": "Experimental/storm_trpo_feasibility",
+          "role": "策略信赖域可行性实验",
+          "maintenance": "source"
+        }
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/storm_trpo_feasibility"
+      }
     }
   ],
   "boundaries": [

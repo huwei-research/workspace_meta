@@ -29,3 +29,6 @@
 | research-lit-harness | [LiteratureLibrary/research_lit_harness](LiteratureLibrary/research_lit_harness/README.md) | LiteratureLibrary/research_lit_harness：可选文献资料服务 |
 | 科研规则与方法 | [research_harness](research_harness/README.md) | research_harness：统一维护源 |
 | SimplexCurvatureProbe | [Experimental/simplex_curvature_probe](Experimental/simplex_curvature_probe/README.md) | Experimental/simplex_curvature_probe：曲率与历史几何实验原型 |
+| CRNPolicySearch | [Experimental/crn_policy_search](Experimental/crn_policy_search/README.md) | Experimental/crn_policy_search：策略搜索可行性实验 |
+| Safe RL 复合步可行性实验 | [Experimental/safe_rl_filter_probe](Experimental/safe_rl_filter_probe/README.md) | Experimental/safe_rl_filter_probe：多约束策略恢复实验原型 |
+| STORM-TRPO 可行性实验 | [Experimental/storm_trpo_feasibility](Experimental/storm_trpo_feasibility/README.md) | Experimental/storm_trpo_feasibility：策略信赖域可行性实验 |
