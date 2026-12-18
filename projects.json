@@ -98,6 +98,11 @@
           "path": "Research/barn",
           "role": "研究主仓",
           "maintenance": "source"
+        },
+        {
+          "path": "Public/barn-solver",
+          "role": "公开求解器与实验复现",
+          "maintenance": "delivery"
         }
       ],
       "ownership": {

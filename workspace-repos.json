@@ -11,6 +11,18 @@
   "repositories": [
     {
       "category": "Public",
+      "path": "Public/barn-solver",
+      "owner": "huwei0121",
+      "repo": "barn-solver",
+      "remote": "https://github.com/huwei0121/barn-solver.git",
+      "localBranch": "codex/release-v1.0.0",
+      "remoteBranch": "main",
+      "visibility": "public",
+      "syncEnabled": false,
+      "note": "Versioned BARN solver exports only. Research materials are maintained separately."
+    },
+    {
+      "category": "Public",
       "path": "Public/qstr",
       "owner": "huwei0121",
       "repo": "qstr",

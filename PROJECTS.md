@@ -8,7 +8,7 @@
 | QuantumPICO_BARN | [Research/quantum_pico_barn](Research/quantum_pico_barn/README.md) | Research/quantum_pico_barn：研究主仓；Public/qgrn：公开求解器与实验复现 |
 | BUPTR | [Research/buptr](Research/buptr/README.md) | Research/buptr：研究主仓；Publish/buptr_paper：现存工作源，待归入研究主仓；Public/buptr：软件发布候选 |
 | SQZO | [Research/sqzo](Research/sqzo/README.md) | Research/sqzo：研究主仓 |
-| BARN | [Research/barn](Research/barn/README.md) | Research/barn：研究主仓 |
+| BARN | [Research/barn](Research/barn/README.md) | Research/barn：研究主仓；Public/barn-solver：公开求解器与实验复现 |
 | FoRN | [Research/forn](Research/forn/README.md) | Research/forn：研究主仓 |
 | FROST | [Research/frost](Research/frost/README.md) | Research/frost：研究主仓 |
 | MATRO | [Research/matro](Research/matro/README.md) | Research/matro：研究与开发主仓；Publish/matro_paper：确定版本的论文交付；Public/matro：确定版本的开源代码交付 |
