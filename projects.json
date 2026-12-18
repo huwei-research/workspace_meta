@@ -516,6 +516,22 @@
         "status": "aligned",
         "source_root": "Experimental/storm_trpo_feasibility"
       }
+    },
+    {
+      "project_id": "pinn_subspace_tr",
+      "display_name": "PINN 子空间信赖域",
+      "entry_root": "Experimental/pinn_subspace_tr",
+      "repo_refs": [
+        {
+          "path": "Experimental/pinn_subspace_tr",
+          "role": "Helmholtz PINN 求解器实验",
+          "maintenance": "source"
+        }
+      ],
+      "ownership": {
+        "status": "aligned",
+        "source_root": "Experimental/pinn_subspace_tr"
+      }
     }
   ],
   "boundaries": [

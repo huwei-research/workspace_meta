@@ -32,3 +32,4 @@
 | CRNPolicySearch | [Experimental/crn_policy_search](Experimental/crn_policy_search/README.md) | Experimental/crn_policy_search：策略搜索可行性实验 |
 | Safe RL 复合步可行性实验 | [Experimental/safe_rl_filter_probe](Experimental/safe_rl_filter_probe/README.md) | Experimental/safe_rl_filter_probe：多约束策略恢复实验原型 |
 | STORM-TRPO 可行性实验 | [Experimental/storm_trpo_feasibility](Experimental/storm_trpo_feasibility/README.md) | Experimental/storm_trpo_feasibility：策略信赖域可行性实验 |
+| PINN 子空间信赖域 | [Experimental/pinn_subspace_tr](Experimental/pinn_subspace_tr/README.md) | Experimental/pinn_subspace_tr：Helmholtz PINN 求解器实验 |
